@@ -5,3 +5,8 @@ This repository contains code to:
 - clean CalREDIE ELR and Disease data from the DDP outputs
 - clean Verily data
 - Merge CalREDIE and Verily data to get case counts and case statuses from CalREDIE
+
+Before you begin, please review
+* [Available code and how to use](https://github.com/smcepi/Alcohol-Drug-Deaths/wiki/Available-files-&-how-to-use)
+* [Downloading and storing data outputs](https://github.com/smcepi/Alcohol-Drug-Deaths/wiki/Common-terms)
+
