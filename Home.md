@@ -7,6 +7,6 @@ This repository contains code to:
 - Merge CalREDIE and Verily data to get case counts and case statuses from CalREDIE
 
 Before you begin, please review
-* [Available code and how to use](https://github.com/smcepi/Alcohol-Drug-Deaths/wiki/Available-files-&-how-to-use)
+* [Available code and how to use](https://github.com/elizabethjump/COVID-19_CalREDIE_Data/wiki/Available-code-and-how-to-use-it)
 * [Downloading and storing data outputs](https://github.com/elizabethjump/COVID-19_CalREDIE_Data/wiki/Downloading-and-storing-data-outputs)
 
