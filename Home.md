@@ -8,5 +8,5 @@ This repository contains code to:
 
 Before you begin, please review
 * [Available code and how to use](https://github.com/smcepi/Alcohol-Drug-Deaths/wiki/Available-files-&-how-to-use)
-* [Downloading and storing data outputs](https://github.com/smcepi/Alcohol-Drug-Deaths/wiki/Common-terms)
+* [Downloading and storing data outputs](https://github.com/elizabethjump/COVID-19_CalREDIE_Data/wiki/Downloading-and-storing-data-outputs)
 
