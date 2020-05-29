@@ -1,4 +1,4 @@
-This repository contains these scripts:
+## This repository contains these scripts:
 
 ### Script to create case counts from CalREDIE data
 
