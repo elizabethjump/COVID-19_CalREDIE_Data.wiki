@@ -2,3 +2,14 @@ If you plan to use the outputs to create dashboards or other visualizations, we'
 
 The CalREDIE_case_cleaning_file is written this way. It writes each data frame twice: first to the "main" file path and second to the archive file, which includes a date and timestamp for the time the file is written. Ex:
 
+**Data_Folder:**
+
+        cases_by_date.csv
+        lab_tt_result_stats.csv      
+
+**Data_Folder/Archive:**
+
+        cases_by_date_20200528_1719.csv
+        cases_by_date_20200527_1745.csv
+        lab_tt_result_stats_20200528_1719.csv 
+        lab_tt_result_stats_20200527_1745.csv    
