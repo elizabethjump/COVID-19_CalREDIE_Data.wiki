@@ -1,6 +1,6 @@
 This repository contains these scripts:
 
-**1. CalREDIE_elr_cleaning_function**
+1. **CalREDIE_elr_cleaning_function**
 
     test
 2. CalREDIE_disease_group_cleaning_function
