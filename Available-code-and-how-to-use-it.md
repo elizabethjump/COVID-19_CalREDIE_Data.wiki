@@ -15,4 +15,16 @@ This repository contains these scripts:
         out serology and contact disease types. 
 
 **CalREDIE_case_cleaning_file**
-4. verily_lab_data_cleaning_file
+
+        To use this file, you need to update your R library, your working 
+        directory and the file paths for the files you want to use. This 
+        file takes CalREDIE outputs, uses the functions above to clean those 
+        files and returns a data set with one status per CalREDIE IncidentID. 
+        The file is written to incorporate Verily data, if you want to. 
+
+**verily_lab_data_cleaning_file**
+
+        To use this file, you need to update your R library, your working 
+        directory and the file path where your Verily data is stored. It 
+        contains a script to reformat the Verily data and to check addresses 
+        to make sure they're correct for your county
