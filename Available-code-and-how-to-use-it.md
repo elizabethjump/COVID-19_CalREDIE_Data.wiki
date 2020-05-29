@@ -1,5 +1,7 @@
 This repository contains these scripts:
 
+## Script to create case counts from CalREDIE data
+
 **CalREDIE_elr_cleaning_function**
 
         You just need to load this file, only edit if you want to look for 
