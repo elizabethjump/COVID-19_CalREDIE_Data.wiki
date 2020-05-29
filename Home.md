@@ -2,9 +2,10 @@ Welcome to the COVID-19_CalREDIE_Data wiki!
 
 This repository contains code to:
 
-1. lean CalREDIE ELR and Disease data from the DDP outputs
-- clean Verily data
-- Merge CalREDIE and Verily data to get case counts and case statuses from CalREDIE
+- Clean CalREDIE ELR DDP output data
+- Clean CalREDIE Disease DDP output data
+- Clean Verily data
+- Merge CalREDIE ELR, CalREDIE ELR and Verily data to get case counts and case statuses
 
 Before you begin, please review
 * [Available code and how to use](https://github.com/elizabethjump/COVID-19_CalREDIE_Data/wiki/Available-code-and-how-to-use-it)
