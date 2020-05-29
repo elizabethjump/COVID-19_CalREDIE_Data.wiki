@@ -27,4 +27,5 @@ This repository contains these scripts:
         To use this file, you need to update your R library, your working 
         directory and the file path where your Verily data is stored. It 
         contains a script to reformat the Verily data and to check addresses 
-        to make sure they're correct for your county
+        to make sure they're correct for your county. If you have Verily data, 
+        run this before you run the **CalREDIE_case_cleaning_file**
