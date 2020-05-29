@@ -14,6 +14,7 @@
 
 **verily_lab_data_cleaning_file**
 
+        You only need to use this file if you have Verily data. 
         To use this file, you need to update your R library, your working 
         directory and the file path where your Verily data is stored. It 
         contains a script to reformat the Verily data and to check addresses 
