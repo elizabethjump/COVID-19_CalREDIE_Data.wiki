@@ -10,4 +10,5 @@ This repository contains code to:
 Before you begin, please review
 * [Available code and how to use](https://github.com/elizabethjump/COVID-19_CalREDIE_Data/wiki/Available-code-and-how-to-use-it)
 * [Downloading and storing CalREDIE data](https://github.com/elizabethjump/COVID-19_CalREDIE_Data/wiki/Downloading-and-storing-CalREDIE-data)
+* [Storing tables from R scripts](https://github.com/elizabethjump/COVID-19_CalREDIE_Data/wiki/Storing-tables-from-R-scripts)
 
