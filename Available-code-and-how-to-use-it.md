@@ -4,7 +4,7 @@
 
 **CalREDIE_case_cleaning_file**
 
-        To use this file, you need to update your R library, your working 
+        To use this file, you need to update your working 
         directory and the file paths for the files you want to use. This 
         file takes CalREDIE outputs, uses the functions above to clean those 
         files and returns a data set with one status per CalREDIE IncidentID. 
@@ -15,7 +15,7 @@
 **verily_lab_data_cleaning_file**
 
         You only need to use this file if you have Verily data. 
-        To use this file, you need to update your R library, your working 
+        To use this file, you need to update your working 
         directory and the file path where your Verily data is stored. It 
         contains a script to reformat the Verily data and to check addresses 
         to make sure they're correct for your county. If you have Verily data, 
